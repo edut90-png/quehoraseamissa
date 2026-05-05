@@ -1,0 +1,117 @@
+﻿igreja_id,dia_semana,hora_inicio,hora_fim,observacao,url_fonte
+1,2,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+1,2,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+1,3,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+1,3,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+1,4,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+1,4,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+1,5,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+1,5,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-saude/
+3,3,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo/
+3,3,15:00,17:00,,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo/
+3,4,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo/
+3,4,15:00,17:00,,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo/
+3,4,20:00,21:00,20h -21h e antes e depois Missas,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo/
+3,5,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo/
+3,5,15:00,17:00,,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo/
+4,2,17:00,,"Adoração: toda Quinta-feira, às 15h",https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-das-gracas/
+4,3,17:00,,"Adoração: toda Quinta-feira, às 15h",https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-das-gracas/
+4,4,17:00,,"Adoração: toda Quinta-feira, às 15h",https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-das-gracas/
+4,5,17:00,,"Adoração: toda Quinta-feira, às 15h",https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-das-gracas/
+6,0,08:00,13:00,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,0,16:30,20:30,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,1,18:30,20:00,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,2,09:00,11:30,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,2,15:30,20:00,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,3,09:00,11:30,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,3,15:30,20:00,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,4,09:00,11:30,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,4,15:30,20:00,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,5,09:00,11:30,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,5,15:30,20:00,,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+6,6,17:30,,17h30,https://arqbrasilia.com.br/todas_paroquias/santuario-sao-francisco-de-assis/
+8,2,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-esperanca/
+8,3,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-esperanca/
+8,4,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-esperanca/
+8,5,16:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-esperanca/
+9,0,07:30,,"7h30, 10h30 e 18h30 Obs.: 30 minutos antes de cada Missa tem | adoração ao Santíssimo e o atendimento de confissões",https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,0,10:30,,"7h30, 10h30 e 18h30 Obs.: 30 minutos antes de cada Missa tem | adoração ao Santíssimo e o atendimento de confissões",https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,0,18:30,,"7h30, 10h30 e 18h30 Obs.: 30 minutos antes de cada Missa tem | adoração ao Santíssimo e o atendimento de confissões",https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,1,06:00,,6h,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,2,06:00,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,2,18:30,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,3,06:00,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,3,18:30,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,4,06:00,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,4,18:30,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,5,06:00,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,5,18:30,,6h e 18h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,6,07:30,,7h30 e 17h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+9,6,17:30,,7h30 e 17h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-operario/
+10,2,18:15,18:45,18h15 até 18h45 por ordem de chegada,https://arqbrasilia.com.br/todas_paroquias/verbo-divino/
+10,3,18:15,18:45,18h15 até 18h45 por ordem de chegada,https://arqbrasilia.com.br/todas_paroquias/verbo-divino/
+10,4,18:15,18:45,18h15 até 18h45 por ordem de chegada,https://arqbrasilia.com.br/todas_paroquias/verbo-divino/
+10,5,18:15,18:45,18h15 até 18h45 por ordem de chegada,https://arqbrasilia.com.br/todas_paroquias/verbo-divino/
+11,2,17:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/mae-da-divina-misericordia/
+11,3,07:00,08:00,,https://arqbrasilia.com.br/todas_paroquias/mae-da-divina-misericordia/
+11,4,19:00,20:00,,https://arqbrasilia.com.br/todas_paroquias/mae-da-divina-misericordia/
+11,5,17:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/mae-da-divina-misericordia/
+11,6,09:00,10:00,,https://arqbrasilia.com.br/todas_paroquias/mae-da-divina-misericordia/
+12,2,18:00,,18h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-lago/
+12,3,18:00,,18h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-lago/
+12,4,18:00,,18h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-lago/
+12,5,18:00,,18h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-lago/
+12,6,09:30,11:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-lago/
+14,3,18:30,,18:30h –,https://arqbrasilia.com.br/todas_paroquias/paroquia-santo-antonio-de-sant-ana-galvao-sao-frei-galvao/
+14,5,18:30,,18:30h –,https://arqbrasilia.com.br/todas_paroquias/paroquia-santo-antonio-de-sant-ana-galvao-sao-frei-galvao/
+19,4,19:30,,Após a missa 19h30,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-de-fatima-4/
+19,6,08:00,,Após a missa 8h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-de-fatima-4/
+20,2,17:30,,17h30 ás 18h30,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-imaculada-conceicao/
+20,2,18:30,,17h30 ás 18h30,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-imaculada-conceicao/
+20,5,17:30,,17h30 ás 18h30,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-imaculada-conceicao/
+20,5,18:30,,17h30 ás 18h30,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-imaculada-conceicao/
+20,6,09:30,10:30,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-da-imaculada-conceicao/
+21,5,09:00,,9h,https://arqbrasilia.com.br/todas_paroquias/bom-jesus-dos-migrantes/
+24,2,15:00,17:30,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-rosario-de-fatima/
+24,3,15:00,17:30,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-rosario-de-fatima/
+24,5,09:00,11:30,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-rosario-de-fatima/
+24,5,15:00,17:30,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-do-rosario-de-fatima/
+30,3,15:00,,15h,https://arqbrasilia.com.br/todas_paroquias/sao-jose-esposo-de-maria/
+30,4,10:00,,10h,https://arqbrasilia.com.br/todas_paroquias/sao-jose-esposo-de-maria/
+30,5,20:30,,20h30,https://arqbrasilia.com.br/todas_paroquias/sao-jose-esposo-de-maria/
+32,2,18:00,19:00,,https://arqbrasilia.com.br/todas_paroquias/sao-mateus/
+32,4,18:00,19:00,,https://arqbrasilia.com.br/todas_paroquias/sao-mateus/
+37,2,15:00,,15h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-mae-dos-migrantes/
+37,3,15:00,,15h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-mae-dos-migrantes/
+37,4,15:00,,15h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-mae-dos-migrantes/
+37,5,15:00,,15h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-mae-dos-migrantes/
+37,5,19:30,,após a missa 19h30,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-mae-dos-migrantes/
+37,6,10:00,,10h,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-mae-dos-migrantes/
+42,4,17:00,18:30,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-2/
+42,5,17:00,18:30,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-2/
+42,6,10:00,12:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-2/
+43,1,17:00,18:45,17h às 18:45h Domingo 20 minutos antes de cada celebração,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-engenho/
+43,2,17:00,18:45,17h às 18:45h Domingo 20 minutos antes de cada celebração,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-engenho/
+43,3,17:00,18:45,17h às 18:45h Domingo 20 minutos antes de cada celebração,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-engenho/
+43,4,17:00,18:45,17h às 18:45h Domingo 20 minutos antes de cada celebração,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-engenho/
+43,5,17:00,18:45,17h às 18:45h Domingo 20 minutos antes de cada celebração,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-engenho/
+46,4,19:30,21:00,,https://arqbrasilia.com.br/todas_paroquias/sao-sebastiao-planaltina/
+46,5,17:30,19:00,,https://arqbrasilia.com.br/todas_paroquias/sao-sebastiao-planaltina/
+48,4,13:30,14:30,,https://arqbrasilia.com.br/todas_paroquias/santa-rita-de-cassia-2/
+59,2,17:00,,17h,https://arqbrasilia.com.br/todas_paroquias/sao-vicente-de-paulo-planaltina/
+59,4,17:00,,17h,https://arqbrasilia.com.br/todas_paroquias/sao-vicente-de-paulo-planaltina/
+59,5,17:00,,17h,https://arqbrasilia.com.br/todas_paroquias/sao-vicente-de-paulo-planaltina/
+60,3,20:00,,após às 20h,https://arqbrasilia.com.br/todas_paroquias/sao-vicente-de-paulo-planaltina/
+63,4,17:30,19:30,"17h30 às 19h30 e após a missa 19h30, durante adoração",https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo-4/
+63,6,17:00,19:00,,https://arqbrasilia.com.br/todas_paroquias/divino-espirito-santo-4/
+65,4,15:00,18:00,,https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-aparecida-5/
+66,3,18:00,,às 18h na,https://arqbrasilia.com.br/todas_paroquias/santa-luzia-planaltina/
+67,5,17:30,,às 17h30,https://arqbrasilia.com.br/todas_paroquias/santa-luzia-planaltina/
+68,2,17:30,,"17h30 entrega de 20 senhas Qua: após a missa da capela, entrega 15 senhas antes da missa Qui: após a missa 19h, entrega de 20 senhas antes da missa",https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-de-nazare-planaltina/
+68,2,19:00,,"17h30 entrega de 20 senhas Qua: após a missa da capela, entrega 15 senhas antes da missa Qui: após a missa 19h, entrega de 20 senhas antes da missa",https://arqbrasilia.com.br/todas_paroquias/nossa-senhora-de-nazare-planaltina/
+69,3,17:30,,17h30 pausa para missa às 19h e após continua confissão até as 21h,https://arqbrasilia.com.br/todas_paroquias/sagrado-coracao-de-jesus/
+69,3,19:00,,17h30 pausa para missa às 19h e após continua confissão até as 21h,https://arqbrasilia.com.br/todas_paroquias/sagrado-coracao-de-jesus/
+69,3,21:00,,17h30 pausa para missa às 19h e após continua confissão até as 21h,https://arqbrasilia.com.br/todas_paroquias/sagrado-coracao-de-jesus/
+70,2,19:00,,19h ante da missa,https://arqbrasilia.com.br/todas_paroquias/paroquia-nossa-senhora-de-fatima/
+70,4,19:00,,19h ante da missa,https://arqbrasilia.com.br/todas_paroquias/paroquia-nossa-senhora-de-fatima/
+70,5,19:00,,19h ante da missa,https://arqbrasilia.com.br/todas_paroquias/paroquia-nossa-senhora-de-fatima/
